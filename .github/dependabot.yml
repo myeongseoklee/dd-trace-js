@@ -116,7 +116,6 @@ updates:
         patterns:
           - "*"
 
-  # Instrumented library support range
   - package-ecosystem: "npm"
     directories:
       - "/vendor"
@@ -124,7 +123,7 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 100
     cooldown:
-      default-days: 1
+      default-days: 5
     labels:
       - dependabot
       - dependencies
@@ -158,6 +157,8 @@ updates:
         update-types:
           - "minor"
           - "patch"
+
+  # Instrumented library support range
   - package-ecosystem: "npm"
     directories:
       - "/packages/dd-trace/test/plugins/versions"
